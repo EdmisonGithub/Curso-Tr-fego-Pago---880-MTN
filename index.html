@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Academia Aulas Online</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+
+        
+        :root {
+            --primary-blue: #0084ff;
+            --dark-blue: #1a1a2e;
+            --cta-orange: #ff6b00; /* Cor de destaque para o checkout */
+            --white: #ffffff;
+            --light-gray: #f4f4f4;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+        body { background-color: var(--white); color: var(--dark-blue); line-height: 1.6; }
+
+        /* Hero Section */
+        header {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+            color: var(--white);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .hero-content { max-width: 800px; margin: 0 auto; }
+
+        .logo-area { margin-bottom: 30px; }
+        .logo-area i { font-size: 50px; color: var(--white); }
+
+        h1 { font-size: 2.5rem; margin-bottom: 20px; line-height: 1.2; }
+
+        .price-box {
+            background: var(--white);
+            color: var(--dark-blue);
+            display: inline-block;
+            padding: 20px 40px;
+            border-radius: 15px;
+            margin: 20px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .price-old { text-decoration: line-through; color: #888; font-size: 1rem; }
+        .price-new { font-size: 2.5rem; font-weight: 700; color: var(--primary-blue); display: block; }
+
+        /* Botão de Checkout Principal */
+        .btn-checkout {
+            background: linear-gradient(to right, #ff8c00, var(--cta-orange));
+            color: white;
+            padding: 20px 40px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.4rem;
+            display: inline-block;
+            margin-top: 20px;
+            text-transform: uppercase;
+            box-shadow: 0 5px 15px rgba(255, 107, 0, 0.4);
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .btn-checkout:hover {
+            transform: scale(1.03);
+            box-shadow: 0 8px 20px rgba(255, 107, 0, 0.6);
+        }
+
+        /* Seção de Tópicos */
+        .features { padding: 60px 20px; max-width: 1000px; margin: 0 auto; }
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 15px;
+            margin-top: 30px;
+        }
+        .feature-item {
+            background: var(--light-gray);
+            padding: 15px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 500;
+        }
+        .feature-item i { color: #2ecc71; }
+
+        /* Garantia e Segurança */
+        .security {
+            background: #f9f9f9;
+            padding: 40px 20px;
+            text-align: center;
+            border-top: 1px solid #eee;
+        }
+        .security-icons {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+            color: #666;
+            font-size: 0.9rem;
+        }
+        .security-icons div { display: flex; flex-direction: column; align-items: center; gap: 5px; }
+        .security-icons i { font-size: 24px; color: #2ecc71; }
+
+        /* Footer */
+        footer { padding: 40px 20px; text-align: center; background: var(--dark-blue); color: white; }
+
+        /* Selo de Vagas */
+        .vagas-alert {
+            background: #ff0000;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 10px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+            .btn-checkout { font-size: 1.1rem; }
+        }
+    </style>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '922545680603716');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=922545680603716&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+
+</head>
+<body>
+
+    <header>
+        <div class="hero-content">
+            <div class="logo-area">
+                <i class="fas fa-graduation-cap"></i>
+                <p>ACADEMIA AULAS ONLINE</p>
+            </div>
+            <div class="vagas-alert">RESTAM APENAS 5 VAGAS</div>
+            <h1>Maximize suas Vendas na Internet com Edmilson Elias</h1>
+            <p>Tenha acesso imediato a todas as aulas gravadas e materiais exclusivos.</p>
+            
+            <div class="price-box">
+                <span class="price-old">De 1500 Mtn</span>
+                <span class="price-new">889 Mtn</span>
+                <a href="https://pay.orbitmembers.com/JQZZBM1NIV9GYMV" class="btn-checkout">
+                    Sim! Quero me Inscrever Agora
+                </a>
+                <p style="font-size: 0.7rem; margin-top: 10px; color: #666;">
+                    <i class="fas fa-shield-alt"></i> Pagamento 100% Seguro
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <section class="features">
+        <h2 style="text-align: center;">O que você recebe ao comprar:</h2>
+        <div class="feature-list">
+            <div class="feature-item"><i class="fas fa-check-circle"></i> Acesso à Meta Business Suite</div>
+            <div class="feature-item"><i class="fas fa-check-circle"></i> Estratégias de Funil de Vendas</div>
+            <div class="feature-item"><i class="fas fa-check-circle"></i> Domínio de Métricas (ROAS, CTR)</div>
+            <div class="feature-item"><i class="fas fa-check-circle"></i> Gestão de Tráfego na Prática</div>
+            <div class="feature-item"><i class="fas fa-check-circle"></i> Suporte para Alunos</div>
+            <div class="feature-item"><i class="fas fa-check-circle"></i> Acesso Vitalício às Aulas</div>
+        </div>
+    </section>
+
+    <section class="security">
+        <h3>Sua compra é segura</h3>
+        <div class="security-icons">
+            <div>
+                <i class="fas fa-lock"></i>
+                <span>Ambiente Seguro</span>
+            </div>
+            <div>
+                <i class="fas fa-bolt"></i>
+                <span>Acesso Imediato</span>
+            </div>
+            <div>
+                <i class="fas fa-certificate"></i>
+                <span>Garantia de Satisfação</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Formador: Edmilson Elias</p>
+        <p style="font-size: 0.8rem; opacity: 0.7; margin-top: 10px;">
+            Dúvidas? <a href="https://wa.me/258878809450" style="color: white; text-decoration: underline;">Fale com o suporte no WhatsApp</a>
+        </p>
+    </footer>
+
+    <script>
+        // Script para garantir que o link de checkout seja clicável e rastreável
+        document.querySelectorAll('.btn-checkout').forEach(button => {
+            button.addEventListener('click', () => {
+                console.log('Iniciando checkout...');
+                // Se estiver usando Pixel, aqui você dispararia o evento 'InitiateCheckout'
+            });
+        });
+    </script>
+</body>
+</html>
